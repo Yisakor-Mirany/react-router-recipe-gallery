@@ -1,3 +1,7 @@
+# React Router build output
+build/
+.react-router/
+
 # Logs
 logs
 *.log
